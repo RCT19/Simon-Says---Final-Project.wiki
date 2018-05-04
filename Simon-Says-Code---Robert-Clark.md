@@ -416,4 +416,5 @@ void loop() {
   //the game by resetting the value of level to zero and lives to three.
   //I referenced the website: "https://circuits.io/circuits/1542469-music-with-arduino-star-wars-theme-song" for the Star Wars theme song
   //code snippit and adapted it to this code.
-} //end loop```
+} //end loop
+```
