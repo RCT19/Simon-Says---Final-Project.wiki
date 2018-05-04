@@ -3,7 +3,7 @@
 Simon Says Code */
 
 
-``int button = 13;
+`int button = 13;`
 int button2 = 12;
 int button3 = 11;
 ``
