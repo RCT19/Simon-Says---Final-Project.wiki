@@ -355,7 +355,7 @@ void loop() {
     victory = true;
   }
   //this if statement tests to see if the user has reached the end of the game. If the user completes the game the Star
-  //Wars theme song.
+  //Wars theme song is played.
 
   while (victory == true) {
     tone(kPinSpeaker, NOTE_C4);
