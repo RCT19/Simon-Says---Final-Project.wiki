@@ -3,10 +3,10 @@
 Simon Says Code */
 
 
-int button = 13;
+``int button = 13;
 int button2 = 12;
 int button3 = 11;
-
+``
 
 //these variables hold the numeric values of the digital input ports the push buttons are connected to on the Arduino
 //circuit board.
