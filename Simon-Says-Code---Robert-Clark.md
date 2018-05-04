@@ -1,5 +1,7 @@
-//Robert Clark
+`//Robert Clark
+
 //Intro to Engineering Analysis Final Project
+
 //Simon Says Code 
 
 
@@ -9,18 +11,21 @@
 
 
 //these variables hold the numeric values of the digital input ports the push buttons are connected to on the Arduino
+
 //circuit board.
 
 `int led = 10;`
 `int led2 = 9;`
 `int led3 = 8;`
 //these variables hold the numeric values of the digital input ports the LEDs are connected to on the Arduino circuit
+
 //board.
 
 `int buttonstate = 0;`
 `int buttonstate2 = 0;`
 `int buttonstate3 = 0;`
 //these variables hold the state of the push buttons. Zero indicates that the push button is not pressed where "HIGH"
+
 //denotes the push button is pressed.
 
 `int buzzer = 7;`
@@ -28,7 +33,9 @@
 
 `int time = 1000;`
 //this variable is responsible for storing the time in which the LEDs are blinked for each sequence. As the game 
+
 //progresses this variable is decremented which decreases the amount of time the user has to remember the sequence, thus
+
 //making the game harder as you go. 
 
 `long r;`
@@ -36,20 +43,26 @@
 
 `int level = 1;`
 //this variable stores the level in which the user is on in the game. The maximum value of this level is 20, before it
+
 //is reset to 0. Therefore, there are 20 levels in the game.
 
 `int amount = 1;`
 //this variable stores the number of LEDs turned on for every sequence. This value is incremented by one for every
+
 //level, which increases the difficulty of the game by requiring the user to remember longer sequences as the game
+
 //progresses.
 
 `int lives = 3;`
 //this variable stores the number of lives the user has. If the user inputs the wrong sequence the value of lives is 
+
 //decremented by one. If the user fails to input the correct sequence three times, the game will display a unique light 
+
 //pattern indicating that the user has no more lives and then the game will reset to level 1.
 
 `unsigned char pattern[20];` 
 //here I created a character array that stores 20 values. This array is responsible for storing the random numbers that 
+
 //correspond with the sequences of the game.
 
 `int patternindex = 0;`
@@ -66,6 +79,7 @@
 
 `const int kPinSpeaker = 7;`
 //this variable holds the numeric value of the digital input port the buzzer is connected to on the Arduino. This 
+
 //variable is used in the song part of the code.
 
 `#define NOTE_C4 262`
@@ -77,10 +91,11 @@
 `#define NOTE_B4 494`
 `#define NOTE_C5 523`
 //these constants are the value of the notes used for the victory song. When arranged in a certain manner, they make 
+
 //the Star Wars theme song.
   
 `void setup(){`
-  ``
+
   `pinMode(led, OUTPUT);`
   `pinMode(led2, OUTPUT);`
   `pinMode(led3, OUTPUT);`
@@ -416,4 +431,4 @@ void loop(){
 //the game by reseting the value of level to zero and lives to three. 
 //I referenced the website: "https://circuits.io/circuits/1542469-music-with-arduino-star-wars-theme-song" for the Star Wars theme song
 //code snippit and adapted it to this code.
-} //end loop
+} //end loop`
