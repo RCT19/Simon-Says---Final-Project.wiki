@@ -1,10 +1,13 @@
-`//Robert Clark
+/*Robert Clark
 //Intro to Engineering Analysis Final Project
-//Simon Says Code
+Simon Says Code */
+
 
 int button = 13;
 int button2 = 12;
 int button3 = 11;
+
+
 //these variables hold the numeric values of the digital input ports the push buttons are connected to on the Arduino
 //circuit board.
 
@@ -413,4 +416,4 @@ void loop(){
 //the game by reseting the value of level to zero and lives to three. 
 //I referenced the website: "https://circuits.io/circuits/1542469-music-with-arduino-star-wars-theme-song" for the Star Wars theme song
 //code snippit and adapted it to this code.
-} //end loop`
+} //end loop
