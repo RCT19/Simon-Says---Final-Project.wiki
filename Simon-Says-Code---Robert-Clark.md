@@ -1,103 +1,103 @@
-/*Robert Clark
+//Robert Clark
 //Intro to Engineering Analysis Final Project
-Simon Says Code */
+//Simon Says Code 
 
 
 `int button = 13;`
-int button2 = 12;
-int button3 = 11;
-``
+`int button2 = 12;`
+`int button3 = 11;`
+
 
 //these variables hold the numeric values of the digital input ports the push buttons are connected to on the Arduino
 //circuit board.
 
-int led = 10;
-int led2 = 9;
-int led3 = 8;
+`int led = 10;`
+`int led2 = 9;`
+`int led3 = 8;`
 //these variables hold the numeric values of the digital input ports the LEDs are connected to on the Arduino circuit
 //board.
 
-int buttonstate = 0;
-int buttonstate2 = 0;
-int buttonstate3 = 0;
+`int buttonstate = 0;`
+`int buttonstate2 = 0;`
+`int buttonstate3 = 0;`
 //these variables hold the state of the push buttons. Zero indicates that the push button is not pressed where "HIGH"
 //denotes the push button is pressed.
 
-int buzzer = 7;
+`int buzzer = 7;`
 //this variable holds the numeric value of the digital input port the buzzer is connected to on the Arduino.
 
-int time = 1000;
+`int time = 1000;`
 //this variable is responsible for storing the time in which the LEDs are blinked for each sequence. As the game 
 //progresses this variable is decremented which decreases the amount of time the user has to remember the sequence, thus
 //making the game harder as you go. 
 
-long r;
+`long r;`
 //this variable stores the random number generated to turn one random LED to create a sequence.
 
-int level = 1;
+`int level = 1;`
 //this variable stores the level in which the user is on in the game. The maximum value of this level is 20, before it
 //is reset to 0. Therefore, there are 20 levels in the game.
 
-int amount = 1;
+`int amount = 1;`
 //this variable stores the number of LEDs turned on for every sequence. This value is incremented by one for every
 //level, which increases the difficulty of the game by requiring the user to remember longer sequences as the game
 //progresses.
 
-int lives = 3;
+`int lives = 3;`
 //this variable stores the number of lives the user has. If the user inputs the wrong sequence the value of lives is 
 //decremented by one. If the user fails to input the correct sequence three times, the game will display a unique light 
 //pattern indicating that the user has no more lives and then the game will reset to level 1.
 
-unsigned char pattern[20]; 
+`unsigned char pattern[20];` 
 //here I created a character array that stores 20 values. This array is responsible for storing the random numbers that 
 //correspond with the sequences of the game.
 
-int patternindex = 0;
+`int patternindex = 0;`
 //this int variable is responsible for storing the value of the index for the array.
 
-boolean failure = false;
+`boolean failure = false;`
 //this boolean variable is responsible for indicating to the program that the user inputted the incorrect sequence. 
 
-boolean victory = false; 
+`boolean victory = false;` 
 //this boolean variable is responsible for indicating to the program that the user won all 20 levels of the game.
 
-int counter = 0;
+`int counter = 0;`
 //this int variable is responsible for counting the number of times the victory song is played.
 
-const int kPinSpeaker = 7;
+`const int kPinSpeaker = 7;`
 //this variable holds the numeric value of the digital input port the buzzer is connected to on the Arduino. This 
 //variable is used in the song part of the code.
 
-#define NOTE_C4 262
-#define NOTE_D4 294 
-#define NOTE_E4 330
-#define NOTE_F4 349
-#define NOTE_G4 392
-#define NOTE_A4 440
-#define NOTE_B4 494
-#define NOTE_C5 523
+`#define NOTE_C4 262`
+`#define NOTE_D4 294`
+`#define NOTE_E4 330`
+`#define NOTE_F4 349`
+`#define NOTE_G4 392`
+`#define NOTE_A4 440`
+`#define NOTE_B4 494`
+`#define NOTE_C5 523`
 //these constants are the value of the notes used for the victory song. When arranged in a certain manner, they make 
 //the Star Wars theme song.
   
-void setup(){
-  
-  pinMode(led, OUTPUT);
-  pinMode(led2, OUTPUT);
-  pinMode(led3, OUTPUT);
+`void setup(){`
+  ``
+  `pinMode(led, OUTPUT);`
+  `pinMode(led2, OUTPUT);`
+  `pinMode(led3, OUTPUT);`
 //in these lines I set all of the LEDs as outputs for the circuit.
   
-  pinMode(button, INPUT);
-  pinMode(button2, INPUT);
-  pinMode(button3, INPUT);
+  `pinMode(button, INPUT);`
+  `pinMode(button2, INPUT);`
+  `pinMode(button3, INPUT);`
 //in these lines I set all of the push buttons as inputs for the circuit.
   
-  pinMode(buzzer, OUTPUT);
-  pinMode(kPinSpeaker, OUTPUT);
+  `pinMode(buzzer, OUTPUT);`
+  `pinMode(kPinSpeaker, OUTPUT);`
 //in these lines I set the buzzer as an output for the circuit.
   
-  randomSeed(analogRead(0));
+  `randomSeed(analogRead(0));`
 //this line creates a source for the random number to be generated.
-}
+`}`
 
 void loop(){
   
