@@ -18,7 +18,7 @@ Overall, the the goal of this project was to design a circuit and a code that wo
 ![final tinker cad circuit model](https://user-images.githubusercontent.com/37048093/39664074-dc303ee8-504b-11e8-89e0-0bad743b3aa1.PNG)
 
 
-               (Final design of circuit modeled using Tinkercad.com)
+                    (Final design of circuit modeled using Tinkercad.com)
                                  
 
 ![circuit schematic](https://user-images.githubusercontent.com/37048093/39664114-74ee3752-504c-11e8-91fc-5f7343ee37af.PNG)
